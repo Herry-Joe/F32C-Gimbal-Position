@@ -1,0 +1,6 @@
+# PlatformIO 构建缓存(大, 不应入库)
+.pio/
+
+# 编辑器/OS 临时文件
+.vscode/
+*.swp
